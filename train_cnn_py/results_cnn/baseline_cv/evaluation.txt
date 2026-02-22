@@ -1,0 +1,11 @@
+5-fold Average Validation Metrics
+AUROC: 0.7483
+AUPR: 0.1783
+F1:    0.3809
+ACC:   0.9298
+
+Final Test Metrics
+AUROC: 0.7277
+AUPR: 0.1945
+F1:    0.1824
+ACC:   0.9093

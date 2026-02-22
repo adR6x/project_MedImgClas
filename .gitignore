@@ -1,0 +1,17 @@
+# -------------------------
+# Python cache and artifacts
+# -------------------------
+__pycache__/
+
+# -------------------------
+# IDE / Editor settings
+# -------------------------
+.vscode/
+
+
+# -------------------------
+# Jupyter / IPython
+# -------------------------
+.ipynb_checkpoints/
+profile_default/
+*.ipynb_convert/
